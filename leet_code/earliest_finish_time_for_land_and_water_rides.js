@@ -5,8 +5,15 @@
  * @param {number[]} waterDuration
  * @return {number}
  */
+/**
+ * @param {number[]} landStartTime
+ * @param {number[]} landDuration
+ * @param {number[]} waterStartTime
+ * @param {number[]} waterDuration
+ * @return {number}
+ */
 var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, waterDuration) {
-    let result = 3000;
+    let result = 5000;
     for (let i = 0; i < landStartTime.length; i++) {
         for (let j = 0; j < waterStartTime.length; j++) {
             // Land -> Water
@@ -17,14 +24,12 @@ var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, 
             const waterTimeline = waterStartTime[j] + waterDuration[j]
             const landStart = Math.max(waterTimeline, landStartTime[i])
             const finishTimeline2 = landStart + landDuration[i]
-            console.log(finishTimeline1, finishTimeline2)
 
             result = Math.min(result, finishTimeline1, finishTimeline2);
         }
     }
     return result
 };
-
 
 // Example 1:
 
