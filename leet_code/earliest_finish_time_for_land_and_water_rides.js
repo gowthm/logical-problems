@@ -28,7 +28,7 @@ var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, 
             result = Math.min(result, finishTimeline1, finishTimeline2);
         }
     }
-    return result
+    return result;
 };
 
 // Example 1:
@@ -37,7 +37,7 @@ var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, 
 
 // Output: 9
 
-// Explanation:​​​​​​​
+// Explanation:
 
 // Plan A (land ride 0 → water ride 0):
 // Start land ride 0 at time landStartTime[0] = 2. Finish at 2 + landDuration[0] = 6.
@@ -59,7 +59,7 @@ var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, 
 
 // Output: 14
 
-// Explanation:​​​​​​​
+// Explanation:
 
 // Plan A (water ride 0 → land ride 0):
 // Start water ride 0 at time waterStartTime[0] = 1. Finish at 1 + waterDuration[0] = 11.
@@ -69,4 +69,3 @@ var earliestFinishTime = function (landStartTime, landDuration, waterStartTime, 
 // Water ride 0 opened at waterStartTime[0] = 1. Start immediately at 8 and finish at 8 + waterDuration[0] = 18.
 // Plan A provides the earliest finish time of 14.​​​​​​​
 
- 
